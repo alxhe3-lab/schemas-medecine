@@ -4416,5 +4416,49 @@
    }
   ],
   "ignores": []
+ },
+ "Anatomie/TP9": {
+  "titre": "Le plexus brachial et les nerfs du membre supérieur",
+  "schemas": [
+   {
+    "n": 1,
+    "legende": "Quelle racine pour quelle région ?",
+    "fichier": "Anatomie/TP9/fig01-d2248cf9.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP9/fig01-d2248cf9.svg",
+    "octets": 3562
+   },
+   {
+    "n": 3,
+    "legende": "Comment les racines deviennent trois troncs secondaires",
+    "fichier": "Anatomie/TP9/fig03-bcf3d3bd.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP9/fig03-bcf3d3bd.svg",
+    "octets": 4950
+   },
+   {
+    "n": 5,
+    "legende": "Quatre passages, du cou à l'aisselle, et ce qui peut comprimer",
+    "fichier": "Anatomie/TP9/fig05-ee78f2cf.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP9/fig05-ee78f2cf.svg",
+    "octets": 3216
+   },
+   {
+    "n": 12,
+    "legende": "Quels nerfs touchent l'humérus, et où ?",
+    "fichier": "Anatomie/TP9/fig12-1f4d58ff.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP9/fig12-1f4d58ff.svg",
+    "octets": 2499
+   }
+  ],
+  "ignores": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
  }
 }
