@@ -4460,5 +4460,76 @@
    10,
    11
   ]
+ },
+ "Anatomie/CM10": {
+  "titre": "Les articulations : généralités, épaule, coude, poignet",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le fil du cours : un seul plan, appliqué aux trois articulations du membre supérieur.",
+    "fichier": "Anatomie/CM10/fig00-c9885977.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM10/fig00-c9885977.svg",
+    "octets": 4788
+   },
+   {
+    "n": 1,
+    "legende": "Fixes, semi-mobiles, mobiles : les sous-types",
+    "fichier": "Anatomie/CM10/fig01-a4883ee0.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM10/fig01-a4883ee0.svg",
+    "octets": 4887
+   },
+   {
+    "n": 2,
+    "legende": "Un, deux ou trois axes de mouvement",
+    "fichier": "Anatomie/CM10/fig02-5699c2f6.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM10/fig02-5699c2f6.svg",
+    "octets": 4563
+   },
+   {
+    "n": 6,
+    "legende": "Plantigrade ou digitigrade ?",
+    "fichier": "Anatomie/CM10/fig06-fa976b6a.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM10/fig06-fa976b6a.svg",
+    "octets": 2034
+   }
+  ],
+  "ignores": [
+   3,
+   4,
+   5
+  ]
+ },
+ "Physiologie/CM10": {
+  "titre": "Le tube digestif au travail : du rôle de chaque segment à l'absorption",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le fil du cours : suivre une molécule de la bouche jusqu'à la cellule qui l'utilise.",
+    "fichier": "Physiologie/CM10/fig00-4b3d00d5.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM10/fig00-4b3d00d5.svg",
+    "octets": 3537
+   },
+   {
+    "n": 1,
+    "legende": "Un segment, une fonction principale",
+    "fichier": "Physiologie/CM10/fig01-6c9efa24.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM10/fig01-6c9efa24.svg",
+    "octets": 4601
+   },
+   {
+    "n": 2,
+    "legende": "Qu'est-ce qui arrive au duodénum ?",
+    "fichier": "Physiologie/CM10/fig02-0ca75aaf.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM10/fig02-0ca75aaf.svg",
+    "octets": 4561
+   }
+  ],
+  "ignores": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
  }
 }

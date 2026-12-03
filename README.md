@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 554 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 561 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -13,7 +13,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 
 ## Par matière
 
-### Anatomie (131 schémas)
+### Anatomie (135 schémas)
 
 - [CM1 · Gamétogenèse et spermatogenèse](Anatomie/CM1/) : 13 schémas
 - [CM2 · L'ovogenèse et le cycle](Anatomie/CM2/) : 11 schémas
@@ -23,6 +23,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM6 · La 4e semaine : du disque au tube](Anatomie/CM6/) : 9 schémas
 - [CM7 · Des semaines 5 à 8 au placenta](Anatomie/CM7/) : 9 schémas
 - [CM8 · Placenta, liquide amniotique et sac vitellin](Anatomie/CM8/) : 8 schémas
+- [CM10 · Les articulations : généralités, épaule, coude, poignet](Anatomie/CM10/) : 4 schémas
 - [TP1 · S'orienter, la colonne, le thorax et l'épaule](Anatomie/TP1/) : 10 schémas
 - [TP2 · Le membre supérieur libre : humérus, radius, ulna, main](Anatomie/TP2/) : 10 schémas
 - [TP3 · L'os coxal](Anatomie/TP3/) : 10 schémas
@@ -69,7 +70,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP8 · La polarimétrie](Biophysique/TP8/) : 6 schémas
 - [TP9 · Les protéines du sang](Biophysique/TP9/) : 10 schémas
 
-### Physiologie (154 schémas)
+### Physiologie (157 schémas)
 
 - [CM1 · Le vivant et l'homéostasie](Physiologie/CM1/) : 9 schémas
 - [CM2 · Potentiels membranaires, canaux et pompes](Physiologie/CM2/) : 12 schémas
@@ -80,6 +81,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM7 · Hémostase et fonction défensive du sang](Physiologie/CM7/) : 14 schémas
 - [CM8 · Le tube digestif : rôle et mouvements](Physiologie/CM8/) : 10 schémas
 - [CM9 · Digestion chimique et absorption](Physiologie/CM9/) : 4 schémas
+- [CM10 · Le tube digestif au travail : du rôle de chaque segment à l'absorption](Physiologie/CM10/) : 3 schémas
 - [TP2 · Transport membranaire et résistance globulaire](Physiologie/TP2/) : 8 schémas
 - [TP3 · Excitabilité et conduction du nerf et du muscle](Physiologie/TP3/) : 7 schémas
 - [TP4 · EMG et chronaximétrie](Physiologie/TP4/) : 4 schémas
@@ -109,4 +111,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*554 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*561 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
