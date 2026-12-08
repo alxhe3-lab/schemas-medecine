@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 561 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 570 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -53,7 +53,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP8 · Les enzymes du sérum : ALAT, GGT et phosphatase alcaline](Biochimie/TP8/) : 5 schémas
 - [TP9 · Dosage de la LDH et de la créatine kinase](Biochimie/TP9/) : 7 schémas
 
-### Biophysique (100 schémas)
+### Biophysique (109 schémas)
 
 - [CM1 · La biophysique, science de frontière](Biophysique/CM1/) : 8 schémas
 - [CM2 · Drépanocytose, Tchernobyl et imagerie](Biophysique/CM2/) : 12 schémas
@@ -69,6 +69,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP7 · La dialyse et sa mesure par conductimétrie](Biophysique/TP7/) : 3 schémas
 - [TP8 · La polarimétrie](Biophysique/TP8/) : 6 schémas
 - [TP9 · Les protéines du sang](Biophysique/TP9/) : 10 schémas
+- [TP11 · Densité, viscosité et tension superficielle](Biophysique/TP11/) : 9 schémas
 
 ### Physiologie (157 schémas)
 
@@ -111,4 +112,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*561 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*570 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
