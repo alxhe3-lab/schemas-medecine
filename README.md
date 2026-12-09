@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 570 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 594 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -34,7 +34,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP8 · Vaisseaux du bassin et du membre inférieur](Anatomie/TP8/) : 3 schémas
 - [TP9 · Le plexus brachial et les nerfs du membre supérieur](Anatomie/TP9/) : 4 schémas
 
-### Biochimie (169 schémas)
+### Biochimie (183 schémas)
 
 - [CM1 · Généralités : les bases de chimie du vivant](Biochimie/CM1/) : 15 schémas
 - [CM2 · Peptides et protéines](Biochimie/CM2/) : 19 schémas
@@ -45,6 +45,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM7 · Cycle de Krebs, chaîne respiratoire et énergétique](Biochimie/CM7/) : 11 schémas
 - [CM8 · Glycogène et voie des pentoses phosphates](Biochimie/CM8/) : 10 schémas
 - [CM9 · Fructose, polyols et acide glucuronique](Biochimie/CM9/) : 5 schémas
+- [CM11 · Régulation du métabolisme : enzymes clés et hormones](Biochimie/CM11/) : 14 schémas
 - [TP1 · Concentrations, osmolarité et perfusion](Biochimie/TP1/) : 9 schémas
 - [TP3 · Le pH et la charge des acides aminés](Biochimie/TP3/) : 9 schémas
 - [TP4 · Ioniser les acides aminés, puis prélever le sang](Biochimie/TP4/) : 11 schémas
@@ -71,7 +72,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP9 · Les protéines du sang](Biophysique/TP9/) : 10 schémas
 - [TP11 · Densité, viscosité et tension superficielle](Biophysique/TP11/) : 9 schémas
 
-### Physiologie (157 schémas)
+### Physiologie (167 schémas)
 
 - [CM1 · Le vivant et l'homéostasie](Physiologie/CM1/) : 9 schémas
 - [CM2 · Potentiels membranaires, canaux et pompes](Physiologie/CM2/) : 12 schémas
@@ -91,6 +92,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP7 · Le sang : hématocrite, VSH, numération des hématies](Physiologie/TP7/) : 8 schémas
 - [TP8 · Les groupes sanguins : AB0 et Rhésus](Physiologie/TP8/) : 7 schémas
 - [TP9 · Le sang : hémoglobine, paramètres dérivés et leucocytes](Physiologie/TP9/) : 11 schémas
+- [TP11 · Digestion buccale et suc gastrique](Physiologie/TP11/) : 10 schémas
 
 ## Comment ils sont faits
 
@@ -112,4 +114,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*570 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*594 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*

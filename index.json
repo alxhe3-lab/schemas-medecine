@@ -4600,5 +4600,185 @@
    }
   ],
   "ignores": []
+ },
+ "Biochimie/CM11": {
+  "titre": "Régulation du métabolisme : enzymes clés et hormones",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Une enzyme clé, quatre façons de la régler ; les hormones passent par elles.",
+    "fichier": "Biochimie/CM11/fig00-459fb432.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig00-459fb432.svg",
+    "octets": 4483
+   },
+   {
+    "n": 1,
+    "legende": "Pourquoi les deux voies ne tournent-elles jamais ensemble ?",
+    "fichier": "Biochimie/CM11/fig01-01c256e3.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig01-01c256e3.svg",
+    "octets": 2801
+   },
+   {
+    "n": 2,
+    "legende": "Deux voies reliées : qui contrôle le carrefour ?",
+    "fichier": "Biochimie/CM11/fig02-f095ff53.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig02-f095ff53.svg",
+    "octets": 3271
+   },
+   {
+    "n": 3,
+    "legende": "Comment le trypsinogène devient-il trypsine ?",
+    "fichier": "Biochimie/CM11/fig03-0323ff9a.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig03-0323ff9a.svg",
+    "octets": 3030
+   },
+   {
+    "n": 4,
+    "legende": "Qui freine qui, qui active qui ?",
+    "fichier": "Biochimie/CM11/fig04-414a5a52.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig04-414a5a52.svg",
+    "octets": 4634
+   },
+   {
+    "n": 5,
+    "legende": "Comment une même enzyme passe-t-elle d'une forme à l'autre ?",
+    "fichier": "Biochimie/CM11/fig05-60bd3566.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig05-60bd3566.svg",
+    "octets": 2877
+   },
+   {
+    "n": 6,
+    "legende": "Que fait l'inducteur, que fait le répresseur ?",
+    "fichier": "Biochimie/CM11/fig06-ce9791b7.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig06-ce9791b7.svg",
+    "octets": 4170
+   },
+   {
+    "n": 7,
+    "legende": "Qui sécrète l'insuline et le glucagon ?",
+    "fichier": "Biochimie/CM11/fig07-5eb53b79.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig07-5eb53b79.svg",
+    "octets": 3072
+   },
+   {
+    "n": 8,
+    "legende": "Pourquoi l'adrénaline est-elle rapide et le cortisol lent ?",
+    "fichier": "Biochimie/CM11/fig08-fbfc094c.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig08-fbfc094c.svg",
+    "octets": 5873
+   },
+   {
+    "n": 9,
+    "legende": "Aux deux carrefours, qui allume quoi ?",
+    "fichier": "Biochimie/CM11/fig09-05d884c5.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig09-05d884c5.svg",
+    "octets": 5264
+   },
+   {
+    "n": 10,
+    "legende": "Quelles enzymes du cycle sont freinées, et par quoi ?",
+    "fichier": "Biochimie/CM11/fig10-d1f463bc.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig10-d1f463bc.svg",
+    "octets": 4233
+   },
+   {
+    "n": 11,
+    "legende": "Pourquoi la voie s'arrête-t-elle d'elle-même ?",
+    "fichier": "Biochimie/CM11/fig11-b39b4fb7.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig11-b39b4fb7.svg",
+    "octets": 3115
+   },
+   {
+    "n": 12,
+    "legende": "Comment une seule hormone allume la dégradation et éteint la synthèse ?",
+    "fichier": "Biochimie/CM11/fig12-56948b19.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig12-56948b19.svg",
+    "octets": 5061
+   },
+   {
+    "n": 13,
+    "legende": "Foie et muscle : pourquoi pas la même régulation ?",
+    "fichier": "Biochimie/CM11/fig13-6ce309ca.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biochimie/CM11/fig13-6ce309ca.svg",
+    "octets": 3348
+   }
+  ],
+  "ignores": []
+ },
+ "Physiologie/TP11": {
+  "titre": "Digestion buccale et suc gastrique",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "La séance suit les aliments : la salive dans la bouche, puis le suc gastrique de l'estomac.",
+    "fichier": "Physiologie/TP11/fig00-0e741ac5.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig00-0e741ac5.svg",
+    "octets": 3968
+   },
+   {
+    "n": 1,
+    "legende": "Salive de toute la bouche, ou salive d'une seule glande ?",
+    "fichier": "Physiologie/TP11/fig01-1f31c1ab.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig01-1f31c1ab.svg",
+    "octets": 7792
+   },
+   {
+    "n": 2,
+    "legende": "Un tube de salive, cinq familles d'analyses",
+    "fichier": "Physiologie/TP11/fig02-0a4dc251.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig02-0a4dc251.svg",
+    "octets": 5650
+   },
+   {
+    "n": 3,
+    "legende": "Filaments blancs ou filaments rouges : qu'a-t-on trouvé ?",
+    "fichier": "Physiologie/TP11/fig03-f12d2db2.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig03-f12d2db2.svg",
+    "octets": 8934
+   },
+   {
+    "n": 4,
+    "legende": "Que reste-t-il de l'amidon après l'amylase salivaire ?",
+    "fichier": "Physiologie/TP11/fig04-5b4294dc.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig04-5b4294dc.svg",
+    "octets": 13310
+   },
+   {
+    "n": 5,
+    "legende": "Où se fait chaque étape ?",
+    "fichier": "Physiologie/TP11/fig05-2c822150.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig05-2c822150.svg",
+    "octets": 7577
+   },
+   {
+    "n": 6,
+    "legende": "Que reste-t-il d'amidon, minute par minute ?",
+    "fichier": "Physiologie/TP11/fig06-50416bc4.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig06-50416bc4.svg",
+    "octets": 9613
+   },
+   {
+    "n": 7,
+    "legende": "Quelle température laisse travailler l'amylase ?",
+    "fichier": "Physiologie/TP11/fig07-3f47231f.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig07-3f47231f.svg",
+    "octets": 7594
+   },
+   {
+    "n": 8,
+    "legende": "Faucher ou Einhorn : par où, et jusqu'où ?",
+    "fichier": "Physiologie/TP11/fig08-5ee03d75.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig08-5ee03d75.svg",
+    "octets": 5015
+   },
+   {
+    "n": 9,
+    "legende": "Deux virages, deux lectures : n1 puis n2",
+    "fichier": "Physiologie/TP11/fig09-3d306f82.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP11/fig09-3d306f82.svg",
+    "octets": 7575
+   }
+  ],
+  "ignores": []
  }
 }
