@@ -4780,5 +4780,100 @@
    }
   ],
   "ignores": []
+ },
+ "Anatomie/CM11": {
+  "titre": "La hanche, le genou et le développement des membres",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "La hanche (parties 1–3), le genou (4–6), puis le bourgeon du membre (7–9).",
+    "fichier": "Anatomie/CM11/fig00-e08b9a39.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig00-e08b9a39.svg",
+    "octets": 5812
+   },
+   {
+    "n": 1,
+    "legende": "Une demi-sphère pour une tête aux deux tiers : le bourrelet comble la différence",
+    "fichier": "Anatomie/CM11/fig01-1e2c6a21.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig01-1e2c6a21.svg",
+    "octets": 6441
+   },
+   {
+    "n": 3,
+    "legende": "Pourquoi « en Y » ? Un éventail aux deux bords épaissis",
+    "fichier": "Anatomie/CM11/fig03-22d8d2c9.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig03-22d8d2c9.svg",
+    "octets": 5818
+   },
+   {
+    "n": 7,
+    "legende": "Deux axes à connaître, et le cône de la circumduction",
+    "fichier": "Anatomie/CM11/fig07-97226b72.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig07-97226b72.svg",
+    "octets": 5781
+   },
+   {
+    "n": 8,
+    "legende": "O à l'extérieur, C à l'intérieur",
+    "fichier": "Anatomie/CM11/fig08-875eaa15.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig08-875eaa15.svg",
+    "octets": 4464
+   },
+   {
+    "n": 10,
+    "legende": "A va à l'Externe, P va à l'interne : les deux croisés forment un X",
+    "fichier": "Anatomie/CM11/fig10-55fa4a05.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig10-55fa4a05.svg",
+    "octets": 5829
+   },
+   {
+    "n": 15,
+    "legende": "Devant on étend, derrière on fléchit",
+    "fichier": "Anatomie/CM11/fig15-66320916.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig15-66320916.svg",
+    "octets": 5278
+   },
+   {
+    "n": 17,
+    "legende": "Du tronc vers le bout : stylopode, zeugopode, autopode",
+    "fichier": "Anatomie/CM11/fig17-946a635d.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig17-946a635d.svg",
+    "octets": 4656
+   },
+   {
+    "n": 18,
+    "legende": "Le supérieur tourne en dehors, l'inférieur en dedans",
+    "fichier": "Anatomie/CM11/fig18-300001c5.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig18-300001c5.svg",
+    "octets": 8033
+   },
+   {
+    "n": 20,
+    "legende": "L'interzone : trois couches, et ce que chacune devient",
+    "fichier": "Anatomie/CM11/fig20-2799a30f.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig20-2799a30f.svg",
+    "octets": 4676
+   },
+   {
+    "n": 21,
+    "legende": "Absent, court ou incomplet : trois malformations à ne pas confondre",
+    "fichier": "Anatomie/CM11/fig21-aa9a8257.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM11/fig21-aa9a8257.svg",
+    "octets": 4266
+   }
+  ],
+  "ignores": [
+   2,
+   4,
+   5,
+   6,
+   9,
+   11,
+   12,
+   13,
+   14,
+   16,
+   19
+  ]
  }
 }

@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 594 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 605 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -13,7 +13,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 
 ## Par matière
 
-### Anatomie (135 schémas)
+### Anatomie (146 schémas)
 
 - [CM1 · Gamétogenèse et spermatogenèse](Anatomie/CM1/) : 13 schémas
 - [CM2 · L'ovogenèse et le cycle](Anatomie/CM2/) : 11 schémas
@@ -24,6 +24,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM7 · Des semaines 5 à 8 au placenta](Anatomie/CM7/) : 9 schémas
 - [CM8 · Placenta, liquide amniotique et sac vitellin](Anatomie/CM8/) : 8 schémas
 - [CM10 · Les articulations : généralités, épaule, coude, poignet](Anatomie/CM10/) : 4 schémas
+- [CM11 · La hanche, le genou et le développement des membres](Anatomie/CM11/) : 11 schémas
 - [TP1 · S'orienter, la colonne, le thorax et l'épaule](Anatomie/TP1/) : 10 schémas
 - [TP2 · Le membre supérieur libre : humérus, radius, ulna, main](Anatomie/TP2/) : 10 schémas
 - [TP3 · L'os coxal](Anatomie/TP3/) : 10 schémas
@@ -114,4 +115,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*594 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*605 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
