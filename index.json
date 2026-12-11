@@ -4875,5 +4875,103 @@
    16,
    19
   ]
+ },
+ "Anatomie/CM9": {
+  "titre": "Cordon ombilical, fœtus à terme et malformations congénitales",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Les numéros sont ceux des parties du cours.",
+    "fichier": "Anatomie/CM9/fig00-00424188.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig00-00424188.svg",
+    "octets": 3976
+   },
+   {
+    "n": 1,
+    "legende": "Pourquoi 3 vaisseaux et pas 4 ? Coupe du cordon",
+    "fichier": "Anatomie/CM9/fig01-c0de779a.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig01-c0de779a.svg",
+    "octets": 2683
+   },
+   {
+    "n": 2,
+    "legende": "5 lettres, 5 critères, 2 points chacun",
+    "fichier": "Anatomie/CM9/fig02-fa83f5ed.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig02-fa83f5ed.svg",
+    "octets": 3758
+   },
+   {
+    "n": 3,
+    "legende": "Une balance très déséquilibrée : 1 facteur qui augmente, 6 qui abaissent",
+    "fichier": "Anatomie/CM9/fig03-370dbdef.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig03-370dbdef.svg",
+    "octets": 2646
+   },
+   {
+    "n": 4,
+    "legende": "Quelle cause est la plus fréquente ?",
+    "fichier": "Anatomie/CM9/fig04-245db3db.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig04-245db3db.svg",
+    "octets": 2042
+   },
+   {
+    "n": 5,
+    "legende": "Trois familles d'agents tératogènes",
+    "fichier": "Anatomie/CM9/fig05-03759603.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig05-03759603.svg",
+    "octets": 3333
+   },
+   {
+    "n": 6,
+    "legende": "Le fil à avoir en tête pour ces questions",
+    "fichier": "Anatomie/CM9/fig06-3f9b097a.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM9/fig06-3f9b097a.svg",
+    "octets": 2256
+   }
+  ],
+  "ignores": []
+ },
+ "Anatomie/TP10": {
+  "titre": "Plexus lombaire, plexus sacral et nerfs du membre inférieur",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Les numéros sont ceux des parties du cours.",
+    "fichier": "Anatomie/TP10/fig00-33b5f054.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP10/fig00-33b5f054.svg",
+    "octets": 4246
+   },
+   {
+    "n": 1,
+    "legende": "De la moelle au plexus : qui sort où ?",
+    "fichier": "Anatomie/TP10/fig01-1b3d6738.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP10/fig01-1b3d6738.svg",
+    "octets": 3804
+   },
+   {
+    "n": 4,
+    "legende": "Pourquoi dit-on qu'elles innervent « en ceinture » ?",
+    "fichier": "Anatomie/TP10/fig04-9c8bbf04.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP10/fig04-9c8bbf04.svg",
+    "octets": 3020
+   },
+   {
+    "n": 11,
+    "legende": "Le fil à avoir en tête pour ces questions",
+    "fichier": "Anatomie/TP10/fig11-4b5520ff.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/TP10/fig11-4b5520ff.svg",
+    "octets": 2185
+   }
+  ],
+  "ignores": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
  }
 }

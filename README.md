@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 605 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 616 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -13,7 +13,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 
 ## Par matière
 
-### Anatomie (146 schémas)
+### Anatomie (157 schémas)
 
 - [CM1 · Gamétogenèse et spermatogenèse](Anatomie/CM1/) : 13 schémas
 - [CM2 · L'ovogenèse et le cycle](Anatomie/CM2/) : 11 schémas
@@ -23,6 +23,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM6 · La 4e semaine : du disque au tube](Anatomie/CM6/) : 9 schémas
 - [CM7 · Des semaines 5 à 8 au placenta](Anatomie/CM7/) : 9 schémas
 - [CM8 · Placenta, liquide amniotique et sac vitellin](Anatomie/CM8/) : 8 schémas
+- [CM9 · Cordon ombilical, fœtus à terme et malformations congénitales](Anatomie/CM9/) : 7 schémas
 - [CM10 · Les articulations : généralités, épaule, coude, poignet](Anatomie/CM10/) : 4 schémas
 - [CM11 · La hanche, le genou et le développement des membres](Anatomie/CM11/) : 11 schémas
 - [TP1 · S'orienter, la colonne, le thorax et l'épaule](Anatomie/TP1/) : 10 schémas
@@ -34,6 +35,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP7 · Vascularisation du membre supérieur](Anatomie/TP7/) : 5 schémas
 - [TP8 · Vaisseaux du bassin et du membre inférieur](Anatomie/TP8/) : 3 schémas
 - [TP9 · Le plexus brachial et les nerfs du membre supérieur](Anatomie/TP9/) : 4 schémas
+- [TP10 · Plexus lombaire, plexus sacral et nerfs du membre inférieur](Anatomie/TP10/) : 4 schémas
 
 ### Biochimie (183 schémas)
 
@@ -115,4 +117,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*605 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*616 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
