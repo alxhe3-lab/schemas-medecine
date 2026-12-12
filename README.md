@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 616 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 645 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -57,13 +57,14 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP8 · Les enzymes du sérum : ALAT, GGT et phosphatase alcaline](Biochimie/TP8/) : 5 schémas
 - [TP9 · Dosage de la LDH et de la créatine kinase](Biochimie/TP9/) : 7 schémas
 
-### Biophysique (109 schémas)
+### Biophysique (120 schémas)
 
 - [CM1 · La biophysique, science de frontière](Biophysique/CM1/) : 8 schémas
 - [CM2 · Drépanocytose, Tchernobyl et imagerie](Biophysique/CM2/) : 12 schémas
 - [CM4 · Méthodes d'étude : l'électrophorèse](Biophysique/CM4/) : 6 schémas
 - [CM5 · Chromatographie, centrifugation, lyophilisation](Biophysique/CM5/) : 11 schémas
 - [CM8 · Les microscopes : optiques et électroniques](Biophysique/CM8/) : 3 schémas
+- [CM10 · La biomembrane et le transport membranaire](Biophysique/CM10/) : 11 schémas
 - [TP1 · Mesurer, convertir, résumer](Biophysique/TP1/) : 5 schémas
 - [TP2 · Optique : les lentilles et l'œil](Biophysique/TP2/) : 9 schémas
 - [TP3 · Radiométrie et dosimétrie](Biophysique/TP3/) : 6 schémas
@@ -75,7 +76,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP9 · Les protéines du sang](Biophysique/TP9/) : 10 schémas
 - [TP11 · Densité, viscosité et tension superficielle](Biophysique/TP11/) : 9 schémas
 
-### Physiologie (167 schémas)
+### Physiologie (185 schémas)
 
 - [CM1 · Le vivant et l'homéostasie](Physiologie/CM1/) : 9 schémas
 - [CM2 · Potentiels membranaires, canaux et pompes](Physiologie/CM2/) : 12 schémas
@@ -87,6 +88,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM8 · Le tube digestif : rôle et mouvements](Physiologie/CM8/) : 10 schémas
 - [CM9 · Digestion chimique et absorption](Physiologie/CM9/) : 4 schémas
 - [CM10 · Le tube digestif au travail : du rôle de chaque segment à l'absorption](Physiologie/CM10/) : 3 schémas
+- [CM11 · Le foie, puis la régulation de l'appareil digestif](Physiologie/CM11/) : 18 schémas
 - [TP2 · Transport membranaire et résistance globulaire](Physiologie/TP2/) : 8 schémas
 - [TP3 · Excitabilité et conduction du nerf et du muscle](Physiologie/TP3/) : 7 schémas
 - [TP4 · EMG et chronaximétrie](Physiologie/TP4/) : 4 schémas
@@ -117,4 +119,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*616 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*645 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*

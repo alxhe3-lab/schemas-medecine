@@ -4973,5 +4973,226 @@
    9,
    10
   ]
+ },
+ "Biophysique/CM10": {
+  "titre": "La biomembrane et le transport membranaire",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le fil du cours : la membrane, puis ce qui la traverse sans énergie, puis avec énergie.",
+    "fichier": "Biophysique/CM10/fig00-45382f1b.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig00-45382f1b.svg",
+    "octets": 3874
+   },
+   {
+    "n": 1,
+    "legende": "De quoi est faite la membrane ?",
+    "fichier": "Biophysique/CM10/fig01-3c884c0a.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig01-3c884c0a.svg",
+    "octets": 22915
+   },
+   {
+    "n": 2,
+    "legende": "Une tête, deux queues, et quatre mouvements",
+    "fichier": "Biophysique/CM10/fig02-0f5087ef.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig02-0f5087ef.svg",
+    "octets": 7062
+   },
+   {
+    "n": 3,
+    "legende": "Traverser ou se poser : intégrale ou périphérique",
+    "fichier": "Biophysique/CM10/fig03-858dd783.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig03-858dd783.svg",
+    "octets": 22850
+   },
+   {
+    "n": 4,
+    "legende": "Qu'est-ce qui rend une membrane fluide ou rigide ?",
+    "fichier": "Biophysique/CM10/fig04-4c0967ee.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig04-4c0967ee.svg",
+    "octets": 14506
+   },
+   {
+    "n": 5,
+    "legende": "Une couche, deux couches, ou une vraie membrane ?",
+    "fichier": "Biophysique/CM10/fig05-b023863c.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig05-b023863c.svg",
+    "octets": 14763
+   },
+   {
+    "n": 6,
+    "legende": "Quatre façons de traverser : trois passives, une active",
+    "fichier": "Biophysique/CM10/fig06-e2b89e74.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig06-e2b89e74.svg",
+    "octets": 4636
+   },
+   {
+    "n": 7,
+    "legende": "Du plus concentré vers le moins concentré",
+    "fichier": "Biophysique/CM10/fig07-6a66c80e.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig07-6a66c80e.svg",
+    "octets": 3387
+   },
+   {
+    "n": 8,
+    "legende": "Canal ou transporteur : quelle différence ?",
+    "fichier": "Biophysique/CM10/fig08-d82476d1.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig08-d82476d1.svg",
+    "octets": 5474
+   },
+   {
+    "n": 9,
+    "legende": "Une pipette, un canal, un ampèremètre et un voltmètre",
+    "fichier": "Biophysique/CM10/fig09-38ae71b3.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig09-38ae71b3.svg",
+    "octets": 2739
+   },
+   {
+    "n": 10,
+    "legende": "3 Na⁺ dehors, 2 K⁺ dedans, 1 ATP",
+    "fichier": "Biophysique/CM10/fig10-b236d8c6.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Biophysique/CM10/fig10-b236d8c6.svg",
+    "octets": 3904
+   }
+  ],
+  "ignores": []
+ },
+ "Physiologie/CM11": {
+  "titre": "Le foie, puis la régulation de l'appareil digestif",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le foie reçoit tout ce que l'intestin absorbe, le renvoie transformé au cœur, et envoie la bile vers l'intestin.",
+    "fichier": "Physiologie/CM11/fig00-10db1ab8.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig00-10db1ab8.svg",
+    "octets": 8013
+   },
+   {
+    "n": 1,
+    "legende": "Deux sangs entrent, un seul sort",
+    "fichier": "Physiologie/CM11/fig01-3c21d245.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig01-3c21d245.svg",
+    "octets": 7707
+   },
+   {
+    "n": 3,
+    "legende": "Pourquoi la zone 3 est-elle la plus fragile ?",
+    "fichier": "Physiologie/CM11/fig03-1c79d8ae.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig03-1c79d8ae.svg",
+    "octets": 7215
+   },
+   {
+    "n": 4,
+    "legende": "Une cellule, deux pôles : le sang d'un côté, la bile de l'autre",
+    "fichier": "Physiologie/CM11/fig04-7ea483de.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig04-7ea483de.svg",
+    "octets": 9667
+   },
+   {
+    "n": 6,
+    "legende": "Que contient la bile ?",
+    "fichier": "Physiologie/CM11/fig06-5721a05b.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig06-5721a05b.svg",
+    "octets": 5117
+   },
+   {
+    "n": 7,
+    "legende": "Les mêmes numéros, du foie à l'intestin",
+    "fichier": "Physiologie/CM11/fig07-92fd5338.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig07-92fd5338.svg",
+    "octets": 8087
+   },
+   {
+    "n": 9,
+    "legende": "Le tour des sels biliaires, en 5 étapes",
+    "fichier": "Physiologie/CM11/fig09-c9923314.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig09-c9923314.svg",
+    "octets": 7900
+   },
+   {
+    "n": 11,
+    "legende": "Entre les repas, la vésicule se remplit ; pendant le repas, elle se vide",
+    "fichier": "Physiologie/CM11/fig11-abe949ad.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig11-abe949ad.svg",
+    "octets": 8311
+   },
+   {
+    "n": 12,
+    "legende": "Le foie stocke, puis libère le glucose",
+    "fichier": "Physiologie/CM11/fig12-de37b620.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig12-de37b620.svg",
+    "octets": 11952
+   },
+   {
+    "n": 13,
+    "legende": "Deux destins pour un acide gras",
+    "fichier": "Physiologie/CM11/fig13-555c2dd8.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig13-555c2dd8.svg",
+    "octets": 6694
+   },
+   {
+    "n": 14,
+    "legende": "Ce qui entre, ce qui sort de l'usine",
+    "fichier": "Physiologie/CM11/fig14-08174535.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig14-08174535.svg",
+    "octets": 6795
+   },
+   {
+    "n": 15,
+    "legende": "Les mêmes numéros, de la rate aux selles",
+    "fichier": "Physiologie/CM11/fig15-41969d13.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig15-41969d13.svg",
+    "octets": 9636
+   },
+   {
+    "n": 17,
+    "legende": "Les trois phases, et ce que fait le paracétamol en surdose",
+    "fichier": "Physiologie/CM11/fig17-ce1e2af4.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig17-ce1e2af4.svg",
+    "octets": 7428
+   },
+   {
+    "n": 18,
+    "legende": "Comment le foie filtre-t-il le sang de l'intestin ?",
+    "fichier": "Physiologie/CM11/fig18-b2e05e50.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig18-b2e05e50.svg",
+    "octets": 4937
+   },
+   {
+    "n": 19,
+    "legende": "Jusqu'où le foie repousse-t-il ?",
+    "fichier": "Physiologie/CM11/fig19-20a069bb.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig19-20a069bb.svg",
+    "octets": 3949
+   },
+   {
+    "n": 20,
+    "legende": "Pourquoi une cirrhose fait-elle des varices, une ascite et des troubles cérébraux ?",
+    "fichier": "Physiologie/CM11/fig20-8cd4e412.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig20-8cd4e412.svg",
+    "octets": 7588
+   },
+   {
+    "n": 21,
+    "legende": "Deux réseaux de neurones dans la paroi, deux freins ou accélérateurs dehors",
+    "fichier": "Physiologie/CM11/fig21-dadd9222.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig21-dadd9222.svg",
+    "octets": 6367
+   },
+   {
+    "n": 22,
+    "legende": "Où naissent les hormones digestives, et où agissent-elles ?",
+    "fichier": "Physiologie/CM11/fig22-0e24be85.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/CM11/fig22-0e24be85.svg",
+    "octets": 5466
+   }
+  ],
+  "ignores": [
+   2,
+   5,
+   8,
+   10,
+   16
+  ]
  }
 }
