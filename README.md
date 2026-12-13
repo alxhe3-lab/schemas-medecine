@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 645 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 649 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -13,7 +13,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 
 ## Par matière
 
-### Anatomie (157 schémas)
+### Anatomie (161 schémas)
 
 - [CM1 · Gamétogenèse et spermatogenèse](Anatomie/CM1/) : 13 schémas
 - [CM2 · L'ovogenèse et le cycle](Anatomie/CM2/) : 11 schémas
@@ -26,6 +26,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [CM9 · Cordon ombilical, fœtus à terme et malformations congénitales](Anatomie/CM9/) : 7 schémas
 - [CM10 · Les articulations : généralités, épaule, coude, poignet](Anatomie/CM10/) : 4 schémas
 - [CM11 · La hanche, le genou et le développement des membres](Anatomie/CM11/) : 11 schémas
+- [CM12 · Cheville, veines superficielles et lymphatiques du membre supérieur](Anatomie/CM12/) : 4 schémas
 - [TP1 · S'orienter, la colonne, le thorax et l'épaule](Anatomie/TP1/) : 10 schémas
 - [TP2 · Le membre supérieur libre : humérus, radius, ulna, main](Anatomie/TP2/) : 10 schémas
 - [TP3 · L'os coxal](Anatomie/TP3/) : 10 schémas
@@ -119,4 +120,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*645 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*649 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*

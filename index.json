@@ -5194,5 +5194,50 @@
    10,
    16
   ]
+ },
+ "Anatomie/CM12": {
+  "titre": "Cheville, veines superficielles et lymphatiques du membre supérieur",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le fil du cours : la cheville, puis le sang veineux, puis la lymphe qui finit, elle aussi, dans les veines.",
+    "fichier": "Anatomie/CM12/fig00-f2d92d6f.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM12/fig00-f2d92d6f.svg",
+    "octets": 4140
+   },
+   {
+    "n": 6,
+    "legende": "Au coude, comment se forment la basilique et la céphalique ?",
+    "fichier": "Anatomie/CM12/fig06-56533eab.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM12/fig06-56533eab.svg",
+    "octets": 4757
+   },
+   {
+    "n": 11,
+    "legende": "Qui draine quoi ? Le quart supérieur droit à part",
+    "fichier": "Anatomie/CM12/fig11-ac8ad700.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM12/fig11-ac8ad700.svg",
+    "octets": 4259
+   },
+   {
+    "n": 12,
+    "legende": "Dans quel ordre la lymphe traverse-t-elle l'aisselle ?",
+    "fichier": "Anatomie/CM12/fig12-dc9b2905.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Anatomie/CM12/fig12-dc9b2905.svg",
+    "octets": 4252
+   }
+  ],
+  "ignores": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   13
+  ]
  }
 }
