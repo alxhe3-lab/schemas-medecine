@@ -1,6 +1,6 @@
 # Schémas de médecine en français
 
-Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 649 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
+Je suis en 1re année de médecine. Pour réviser, je fais des fiches de chaque cours avec Claude, et chaque fiche a ses schémas. Plutôt que de les garder pour moi, je les mets tous ici : 656 pour l'instant, en physio, biochimie, biophysique, anatomie et embryo. Il y en a de nouveaux après chaque cours.
 
 Chaque schéma répond à une question précise (genre « où se place le potentiel de repos, et pourquoi ? ») et se comprend en quelques secondes.
 
@@ -77,7 +77,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP9 · Les protéines du sang](Biophysique/TP9/) : 10 schémas
 - [TP11 · Densité, viscosité et tension superficielle](Biophysique/TP11/) : 9 schémas
 
-### Physiologie (185 schémas)
+### Physiologie (192 schémas)
 
 - [CM1 · Le vivant et l'homéostasie](Physiologie/CM1/) : 9 schémas
 - [CM2 · Potentiels membranaires, canaux et pompes](Physiologie/CM2/) : 12 schémas
@@ -99,6 +99,7 @@ Chaque schéma répond à une question précise (genre « où se place le potent
 - [TP8 · Les groupes sanguins : AB0 et Rhésus](Physiologie/TP8/) : 7 schémas
 - [TP9 · Le sang : hémoglobine, paramètres dérivés et leucocytes](Physiologie/TP9/) : 11 schémas
 - [TP11 · Digestion buccale et suc gastrique](Physiologie/TP11/) : 10 schémas
+- [TP12 · Digestion intestinale : bile, suc pancréatique, exploration](Physiologie/TP12/) : 7 schémas
 
 ## Comment ils sont faits
 
@@ -120,4 +121,4 @@ Si ça t'aide pour tes révisions, une étoile fait plaisir et aide d'autres ét
 
 ---
 
-*649 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*
+*656 diagrams for first-year medical school, in French, made from my own revision sheets. New ones after every lecture. Free to use (CC BY 4.0).*

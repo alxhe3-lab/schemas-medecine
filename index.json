@@ -5239,5 +5239,60 @@
    10,
    13
   ]
+ },
+ "Physiologie/TP12": {
+  "titre": "Digestion intestinale : bile, suc pancréatique, exploration",
+  "schemas": [
+   {
+    "n": 0,
+    "legende": "Le fil du cours : la sonde va au duodénum, on recueille, puis on analyse.",
+    "fichier": "Physiologie/TP12/fig00-859d85c6.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig00-859d85c6.svg",
+    "octets": 4006
+   },
+   {
+    "n": 1,
+    "legende": "Comment savoir où est le bout de la sonde ?",
+    "fichier": "Physiologie/TP12/fig01-b41bffe6.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig01-b41bffe6.svg",
+    "octets": 2366
+   },
+   {
+    "n": 2,
+    "legende": "Dans quel ordre recueille-t-on ?",
+    "fichier": "Physiologie/TP12/fig02-2be14d14.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig02-2be14d14.svg",
+    "octets": 3088
+   },
+   {
+    "n": 3,
+    "legende": "Quel est le dernier tube incolore ?",
+    "fichier": "Physiologie/TP12/fig03-9101c943.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig03-9101c943.svg",
+    "octets": 4649
+   },
+   {
+    "n": 4,
+    "legende": "Comment sépare-t-on les produits l'un après l'autre ?",
+    "fichier": "Physiologie/TP12/fig04-aaefd68f.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig04-aaefd68f.svg",
+    "octets": 3785
+   },
+   {
+    "n": 5,
+    "legende": "Que change l'ajout de sels biliaires ?",
+    "fichier": "Physiologie/TP12/fig05-832c62d9.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig05-832c62d9.svg",
+    "octets": 2618
+   },
+   {
+    "n": 6,
+    "legende": "Quel examen pour quelle zone ?",
+    "fichier": "Physiologie/TP12/fig06-dddfff71.svg",
+    "url": "https://cdn.jsdelivr.net/gh/alxhe3-lab/schemas-medecine@main/Physiologie/TP12/fig06-dddfff71.svg",
+    "octets": 3235
+   }
+  ],
+  "ignores": []
  }
 }
